@@ -978,10 +978,15 @@ nav {
 
 .contact-item-text p,
 .contact-item-text a {
+  display: block;
   font-size: 0.9em;
   color: var(--text-secondary);
   transition: color var(--transition-fast);
   overflow-wrap: anywhere;
+}
+
+.contact-item-text a + a {
+  margin-top: 4px;
 }
 
 .contact-item-text a:hover {
@@ -1270,6 +1275,24 @@ footer {
   .stat-item {
     padding: 22px 28px;
     min-width: 140px;
+  }
+
+  footer {
+    padding: 28px 5%;
+  }
+
+  .footer-content {
+    gap: 14px;
+  }
+
+  .footer-logo {
+    font-size: 1.25em;
+  }
+
+  .footer-socials a {
+    width: 36px;
+    height: 36px;
+    font-size: 0.95em;
   }
 }
 
